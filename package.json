@@ -1,0 +1,9 @@
+{
+  "name": "dev-root",
+  "private": true,
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "powershell -ExecutionPolicy Bypass -File ./start-all.ps1",
+    "dev:quiet": "powershell -ExecutionPolicy Bypass -File ./start-all.ps1 -Quiet"
+  }
+}

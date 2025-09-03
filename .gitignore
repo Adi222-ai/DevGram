@@ -1,0 +1,42 @@
+# Root ignores for Python, Django, Node, Vite, Expo/React Native
+
+# Python / Django
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.log
+.env
+.venv/
+venv/
+
+# Django project artifacts
+DJANGO/socialmedia/db.sqlite3
+DJANGO/socialmedia/media/
+DJANGO/socialmedia/staticfiles/
+
+# Node / npm / yarn / pnpm
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tsbuildinfo
+
+# Vite (React web)
+React-vite/react/dist/
+React-vite/react/node_modules/
+React-vite/react/.vite/
+
+# Expo / React Native
+React-Native/devconnect/.expo/
+React-Native/devconnect/.expo-shared/
+React-Native/devconnect/node_modules/
+React-Native/devconnect/ios/
+React-Native/devconnect/android/
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
